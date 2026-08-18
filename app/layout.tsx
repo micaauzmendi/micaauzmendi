@@ -3,15 +3,10 @@ import Script from "next/script";
 import { DM_Sans, JetBrains_Mono, Jost } from "next/font/google";
 import { AmbientBackground } from "@/components/ui/AmbientBackground";
 import { ThemeProvider } from "@/components/ThemeProvider";
+import { SHARE_IMAGE, SITE_DESCRIPTION, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const GA_MEASUREMENT_ID = "G-7BC7CKWSL1";
-
-const SITE_URL = "https://micaelaauzmendi.com";
-const SITE_DESCRIPTION =
-  "Micaela Auzmendi — Product Designer especializada en UX/UI, Design Systems e integración de IA en procesos de diseño de producto.";
-// Versión optimizada (1200x630) de /photos/share-portfolio.png para previews de link
-const SHARE_IMAGE = "/photos/share-portfolio-og.jpg";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
