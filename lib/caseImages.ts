@@ -30,6 +30,9 @@ const CASE_FOLDERS: Record<string, string> = {
   arbolado: "6.Proyecto Arbolado GCBA",
   khalipa: "7.Caso de Estudio - khalipa",
   sisgea: "8.Caso de Estudio - Sisgea",
+  dolche: "9.Caso de Estudio - Dolche",
+  fason: "10.Caso de Estudio - Fason de Alfajores",
+  anavaalodealba: "11.Caso de Estudio - Ana va a lo de Alba",
 };
 
 function sortKey(file: string) {

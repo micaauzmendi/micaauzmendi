@@ -524,6 +524,39 @@ export const es: Dictionary = {
       featured: true,
     },
     {
+      id: "dolche",
+      title: "Dolche · Catálogos digitales",
+      category: "UX/UI",
+      tags: ["ux-ui", "ecommerce"],
+      year: "2026",
+      description:
+        "Diseño y desarrollo de dos catálogos web, mayorista y para locales, conectados a una planilla de Google: el cliente arma su pedido y llega completo por WhatsApp.",
+      image: "/photos/dolche-portada-hd.jpg",
+      behanceUrl: "BEHANCE_DOLCHE",
+    },
+    {
+      id: "fason",
+      title: "Fasón de Alfajores",
+      category: "Brands",
+      tags: ["branding", "ux-ui"],
+      year: "2026",
+      description:
+        "Identidad de marca y landing de captación para una fábrica de alfajores y conitos con marca propia del cliente, pensada para llevar a pedir una cotización.",
+      image: "/photos/fason-portada-hd.jpg",
+      behanceUrl: "BEHANCE_FASON",
+    },
+    {
+      id: "anavaalodealba",
+      title: "Ana va a lo de Alba",
+      category: "Brands",
+      tags: ["branding", "ecommerce"],
+      year: "2026",
+      description:
+        "Identidad de marca, tienda online en Tiendanube y piezas para Instagram y Meta Ads para un cuento infantil escrito por dos psicólogas.",
+      image: "/photos/anavaalodealba-portada-hd.jpg",
+      behanceUrl: "BEHANCE_ALBA",
+    },
+    {
       id: "appis",
       title: "Appis Group",
       category: "Brands",
