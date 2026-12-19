@@ -524,7 +524,7 @@ export const en: Dictionary = {
       description:
         "Design and development of two web catalogs, wholesale and in-store, connected to a Google Sheet: customers build their own order and it arrives complete via WhatsApp.",
       image: "/photos/dolche-portada-hd.jpg",
-      behanceUrl: "BEHANCE_DOLCHE",
+      behanceUrl: "https://www.behance.net/gallery/260051961/Dolche-Catalogos-digitales",
     },
     {
       id: "fason",
@@ -535,7 +535,7 @@ export const en: Dictionary = {
       description:
         "Brand identity and lead-generation landing page for a private-label alfajor factory, built to guide brands toward requesting a quote.",
       image: "/photos/fason-portada-hd.jpg",
-      behanceUrl: "BEHANCE_FASON",
+      behanceUrl: "https://www.behance.net/gallery/260052097/Fason-de-Alfajores-Landing-de-captacion",
     },
     {
       id: "anavaalodealba",
@@ -546,7 +546,7 @@ export const en: Dictionary = {
       description:
         "Brand identity, Tiendanube online store and Instagram and Meta Ads pieces for a children's book written by two child psychologists.",
       image: "/photos/anavaalodealba-portada-hd.jpg",
-      behanceUrl: "BEHANCE_ALBA",
+      behanceUrl: "https://www.behance.net/gallery/260051751/Ana-va-a-lo-de-Alba-Identidad-y-tienda-online",
     },
     {
       id: "appis",

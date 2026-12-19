@@ -532,7 +532,7 @@ export const es: Dictionary = {
       description:
         "Diseño y desarrollo de dos catálogos web, mayorista y para locales, conectados a una planilla de Google: el cliente arma su pedido y llega completo por WhatsApp.",
       image: "/photos/dolche-portada-hd.jpg",
-      behanceUrl: "BEHANCE_DOLCHE",
+      behanceUrl: "https://www.behance.net/gallery/260051961/Dolche-Catalogos-digitales",
     },
     {
       id: "fason",
@@ -543,7 +543,7 @@ export const es: Dictionary = {
       description:
         "Identidad de marca y landing de captación para una fábrica de alfajores y conitos con marca propia del cliente, pensada para llevar a pedir una cotización.",
       image: "/photos/fason-portada-hd.jpg",
-      behanceUrl: "BEHANCE_FASON",
+      behanceUrl: "https://www.behance.net/gallery/260052097/Fason-de-Alfajores-Landing-de-captacion",
     },
     {
       id: "anavaalodealba",
@@ -554,7 +554,7 @@ export const es: Dictionary = {
       description:
         "Identidad de marca, tienda online en Tiendanube y piezas para Instagram y Meta Ads para un cuento infantil escrito por dos psicólogas.",
       image: "/photos/anavaalodealba-portada-hd.jpg",
-      behanceUrl: "BEHANCE_ALBA",
+      behanceUrl: "https://www.behance.net/gallery/260051751/Ana-va-a-lo-de-Alba-Identidad-y-tienda-online",
     },
     {
       id: "appis",
